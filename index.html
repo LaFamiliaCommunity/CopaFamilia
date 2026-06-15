@@ -404,6 +404,134 @@
   @media (prefers-reduced-motion: reduce) {
     .reveal, .reveal-left, .reveal-scale { transition: none; opacity: 1; transform: none; }
   }
+
+  /* ─── TIPP SECTION ─── */
+  .tipp-section { max-width: 1200px; margin: 0 auto; padding: 100px 48px; }
+
+  /* AUTH TABS */
+  .auth-tabs { display: flex; gap: 0; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 14px; padding: 4px; margin-bottom: 28px; width: fit-content; }
+  .auth-tab { padding: 10px 24px; border-radius: 10px; font-size: 14px; font-weight: 600; cursor: pointer; border: none; background: transparent; color: var(--gray); transition: all 0.2s; }
+  .auth-tab.active { background: var(--red); color: var(--white); }
+
+  /* AUTH FORM */
+  .auth-box { background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 36px; max-width: 440px; }
+  .auth-box .form-group { margin-bottom: 14px; }
+  .auth-box .form-group label { font-size: 12px; font-weight: 700; color: var(--gray); letter-spacing: 0.5px; text-transform: uppercase; display: block; margin-bottom: 7px; }
+  .auth-box .form-group input {
+    background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+    border-radius: 12px; padding: 12px 16px;
+    color: var(--white); font-size: 15px; font-family: 'Inter', sans-serif;
+    outline: none; transition: border-color 0.2s; width: 100%;
+  }
+  .auth-box .form-group input:focus { border-color: rgba(232,25,44,0.5); }
+  .auth-msg { font-size: 13px; margin-bottom: 14px; display: none; padding: 10px 14px; border-radius: 8px; }
+  .auth-msg.error { background: rgba(232,25,44,0.12); color: var(--red); display: block; }
+  .auth-msg.success { background: rgba(100,200,100,0.12); color: #6fcf6f; display: block; }
+  .btn-auth { width: 100%; background: var(--red); color: var(--white); border: none; border-radius: 12px; padding: 13px; font-size: 15px; font-weight: 700; cursor: pointer; transition: all 0.2s; margin-top: 4px; }
+  .btn-auth:hover { background: #c4101f; }
+  .auth-switch { font-size: 13px; color: var(--gray); margin-top: 16px; text-align: center; }
+  .auth-switch a { color: var(--red); cursor: pointer; font-weight: 600; text-decoration: none; }
+  .auth-switch a:hover { text-decoration: underline; }
+
+  /* LOGGED IN: TIPP AREA */
+  .tipp-user-bar {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    background: rgba(232,25,44,0.07); border: 1px solid rgba(232,25,44,0.2);
+    border-radius: 16px; padding: 16px 22px; margin-bottom: 28px;
+  }
+  .tipp-user-bar .welcome { font-size: 15px; font-weight: 700; }
+  .tipp-user-bar .welcome span { color: var(--red); }
+  .btn-logout { background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: var(--gray); border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: 700; cursor: pointer; transition: all 0.2s; }
+  .btn-logout:hover { color: var(--white); border-color: rgba(255,255,255,0.2); }
+
+  /* TIPP CARDS */
+  .tipp-games { display: flex; flex-direction: column; gap: 14px; }
+  .tipp-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 20px; padding: 24px 28px;
+    transition: border-color 0.3s, background 0.3s;
+  }
+  .tipp-card:hover { border-color: rgba(255,255,255,0.13); }
+  .tipp-card.locked { opacity: 0.55; pointer-events: none; }
+  .tipp-card.saved { border-color: rgba(100,200,100,0.35); background: rgba(100,200,100,0.04); }
+
+  .tipp-card-top {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    margin-bottom: 20px;
+  }
+  .tipp-stage-badge {
+    font-size: 10px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase;
+    color: var(--red); background: rgba(232,25,44,0.12); border: 1px solid rgba(232,25,44,0.2);
+    padding: 4px 10px; border-radius: 6px;
+  }
+  .tipp-time { font-size: 13px; color: var(--gray); }
+  .tipp-locked-label { font-size: 11px; color: var(--gray); font-weight: 600; letter-spacing: 1px; }
+
+  .tipp-matchup {
+    display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px;
+  }
+  .tipp-team-home { text-align: right; }
+  .tipp-team-away { text-align: left; }
+  .tipp-team-name { font-size: 17px; font-weight: 800; margin-bottom: 4px; }
+  .tipp-team-sub { font-size: 12px; color: var(--gray); }
+
+  .tipp-inputs {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .tipp-score-input {
+    width: 54px; height: 54px; background: rgba(255,255,255,0.06);
+    border: 1.5px solid var(--border); border-radius: 14px;
+    color: var(--white); font-size: 22px; font-family: 'Bebas Neue', sans-serif;
+    text-align: center; outline: none; transition: border-color 0.2s;
+    -moz-appearance: textfield;
+  }
+  .tipp-score-input::-webkit-outer-spin-button,
+  .tipp-score-input::-webkit-inner-spin-button { -webkit-appearance: none; }
+  .tipp-score-input:focus { border-color: rgba(232,25,44,0.6); background: rgba(232,25,44,0.06); }
+  .tipp-colon { font-family: 'Bebas Neue', sans-serif; font-size: 28px; color: var(--gray); }
+
+  .tipp-card-bottom {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border);
+  }
+  .tipp-saved-info { font-size: 13px; color: #6fcf6f; font-weight: 600; display: none; }
+  .tipp-saved-info.show { display: block; }
+  .btn-tipp-save {
+    background: var(--red); color: var(--white);
+    border: none; border-radius: 10px; padding: 10px 22px;
+    font-size: 13px; font-weight: 700; cursor: pointer; transition: all 0.2s;
+  }
+  .btn-tipp-save:hover { background: #c4101f; transform: translateY(-1px); }
+  .btn-tipp-save:disabled { background: rgba(255,255,255,0.1); color: var(--gray); cursor: not-allowed; transform: none; }
+
+  /* LEADERBOARD */
+  .leaderboard { margin-top: 56px; }
+  .lb-title { font-family: 'Bebas Neue', sans-serif; font-size: 36px; margin-bottom: 20px; }
+  .lb-list { display: flex; flex-direction: column; gap: 10px; }
+  .lb-row {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 14px 20px;
+    display: flex; align-items: center; gap: 16px;
+    transition: all 0.2s;
+  }
+  .lb-row.me { border-color: rgba(232,25,44,0.35); background: rgba(232,25,44,0.06); }
+  .lb-rank { font-family: 'Bebas Neue', sans-serif; font-size: 22px; width: 32px; text-align: center; color: var(--gray); }
+  .lb-row:nth-child(1) .lb-rank { color: var(--gold); }
+  .lb-row:nth-child(2) .lb-rank { color: #C0C0C0; }
+  .lb-row:nth-child(3) .lb-rank { color: #CD7F32; }
+  .lb-name { flex: 1; font-size: 15px; font-weight: 700; }
+  .lb-pts { font-family: 'Bebas Neue', sans-serif; font-size: 24px; color: var(--red); }
+  .lb-pts-label { font-size: 11px; color: var(--gray); margin-left: 4px; }
+  .lb-empty { color: var(--gray); font-size: 15px; padding: 24px 0; }
+
+  @media (max-width: 768px) {
+    .tipp-section { padding: 60px 20px; }
+    .tipp-matchup { grid-template-columns: 1fr; text-align: center; gap: 12px; }
+    .tipp-team-home, .tipp-team-away { text-align: center; }
+    .tipp-inputs { justify-content: center; }
+    .tipp-card-bottom { flex-direction: column; align-items: stretch; }
+    .btn-tipp-save { width: 100%; text-align: center; }
+  }
 </style>
 </head>
 <body>
@@ -492,6 +620,58 @@
     <div class="live-badge"><div class="live-dot"></div>Live Updates</div>
   </div>
   <div class="games-list reveal" id="games-list"></div>
+</div>
+
+<div class="divider"></div>
+
+<!-- TIPP SECTION -->
+<div class="tipp-section reveal" id="tippen">
+  <div class="section-label">Tipp-Spiel</div>
+  <div class="section-title">Dein Tipp ⚽</div>
+  <div class="section-desc" style="margin-bottom:40px;">Tippe auf die Spiele der Copa Familia und zeig wer den besten Instinct hat. Konto anlegen, tippen, gewinnen.</div>
+
+  <!-- NOT LOGGED IN -->
+  <div id="tipp-auth">
+    <div class="auth-tabs">
+      <button class="auth-tab active" onclick="switchTab('register')">Konto anlegen</button>
+      <button class="auth-tab" onclick="switchTab('login')">Einloggen</button>
+    </div>
+
+    <div class="auth-box">
+      <!-- REGISTER -->
+      <div id="tab-register">
+        <div class="form-group"><label>Dein Name</label><input type="text" id="reg-name" placeholder="z.B. El Capitan"></div>
+        <div class="form-group"><label>Benutzername</label><input type="text" id="reg-user" placeholder="@username"></div>
+        <div class="form-group"><label>Passwort</label><input type="password" id="reg-pw" placeholder="Mindestens 4 Zeichen"></div>
+        <div class="auth-msg" id="reg-msg"></div>
+        <button class="btn-auth" onclick="doRegister()">Konto erstellen ✓</button>
+        <div class="auth-switch">Schon ein Konto? <a onclick="switchTab('login')">Einloggen</a></div>
+      </div>
+      <!-- LOGIN -->
+      <div id="tab-login" style="display:none">
+        <div class="form-group"><label>Benutzername</label><input type="text" id="login-user" placeholder="@username"></div>
+        <div class="form-group"><label>Passwort</label><input type="password" id="login-pw" placeholder="Passwort" onkeydown="if(event.key==='Enter')doLogin()"></div>
+        <div class="auth-msg" id="login-msg"></div>
+        <button class="btn-auth" onclick="doLogin()">Einloggen →</button>
+        <div class="auth-switch">Noch kein Konto? <a onclick="switchTab('register')">Jetzt anlegen</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGGED IN -->
+  <div id="tipp-area" style="display:none">
+    <div class="tipp-user-bar">
+      <div class="welcome">Hallo, <span id="tipp-username"></span> 👋</div>
+      <button class="btn-logout" onclick="doLogout()">Ausloggen</button>
+    </div>
+    <div class="tipp-games" id="tipp-games-list"></div>
+
+    <!-- LEADERBOARD -->
+    <div class="leaderboard reveal">
+      <div class="lb-title">🏆 Rangliste</div>
+      <div class="lb-list" id="lb-list"></div>
+    </div>
+  </div>
 </div>
 
 <div class="divider"></div>
@@ -743,6 +923,181 @@ function deleteGame(idx){
 document.getElementById('overlay').addEventListener('click',function(e){
   if(e.target===this) closeAdmin();
 });
+
+// ════════════════════════════════════════
+// TIPP SYSTEM
+// ════════════════════════════════════════
+var USERS_KEY   = 'cf_users_v1';
+var TIPPS_KEY   = 'cf_tipps_v1';
+var SESSION_KEY = 'cf_session_v1';
+
+function getUsers(){ try{ return JSON.parse(localStorage.getItem(USERS_KEY))||{}; }catch(e){ return {}; } }
+function saveUsers(u){ localStorage.setItem(USERS_KEY, JSON.stringify(u)); }
+function getTipps(){ try{ return JSON.parse(localStorage.getItem(TIPPS_KEY))||{}; }catch(e){ return {}; } }
+function saveTipps(t){ localStorage.setItem(TIPPS_KEY, JSON.stringify(t)); }
+function getSession(){ return localStorage.getItem(SESSION_KEY)||null; }
+function setSession(u){ localStorage.setItem(SESSION_KEY, u||''); }
+
+// ── TAB SWITCH
+function switchTab(tab){
+  var tabs = document.querySelectorAll('.auth-tab');
+  tabs[0].classList.toggle('active', tab==='register');
+  tabs[1].classList.toggle('active', tab==='login');
+  document.getElementById('tab-register').style.display = tab==='register'?'block':'none';
+  document.getElementById('tab-login').style.display    = tab==='login'?'block':'none';
+}
+
+// ── REGISTER
+function doRegister(){
+  var name = document.getElementById('reg-name').value.trim();
+  var user = document.getElementById('reg-user').value.trim().toLowerCase().replace(/[^a-z0-9_]/g,'');
+  var pw   = document.getElementById('reg-pw').value;
+  var msg  = document.getElementById('reg-msg');
+  msg.className='auth-msg';
+  if(!name||!user||!pw){ msg.className='auth-msg error'; msg.textContent='Bitte alle Felder ausfüllen.'; return; }
+  if(pw.length<4){ msg.className='auth-msg error'; msg.textContent='Passwort muss mindestens 4 Zeichen haben.'; return; }
+  var users=getUsers();
+  if(users[user]){ msg.className='auth-msg error'; msg.textContent='Benutzername bereits vergeben.'; return; }
+  users[user]={name:name,pw:btoa(pw),pts:0};
+  saveUsers(users);
+  setSession(user);
+  msg.className='auth-msg success'; msg.textContent='Konto erstellt! Willkommen 🎉';
+  setTimeout(showTippArea,700);
+}
+
+// ── LOGIN
+function doLogin(){
+  var user = document.getElementById('login-user').value.trim().toLowerCase();
+  var pw   = document.getElementById('login-pw').value;
+  var msg  = document.getElementById('login-msg');
+  msg.className='auth-msg';
+  var users=getUsers();
+  if(!users[user]||users[user].pw!==btoa(pw)){ msg.className='auth-msg error'; msg.textContent='Falscher Benutzername oder Passwort.'; return; }
+  setSession(user);
+  showTippArea();
+}
+
+// ── LOGOUT
+function doLogout(){
+  setSession(null);
+  document.getElementById('tipp-area').style.display='none';
+  document.getElementById('tipp-auth').style.display='block';
+}
+
+// ── SHOW TIPP AREA
+function showTippArea(){
+  var user=getSession();
+  if(!user) return;
+  var users=getUsers();
+  document.getElementById('tipp-auth').style.display='none';
+  document.getElementById('tipp-area').style.display='block';
+  document.getElementById('tipp-username').textContent = users[user]?users[user].name:user;
+  renderTippGames();
+  renderLeaderboard();
+}
+
+// ── RENDER TIPP GAMES
+function renderTippGames(){
+  var user=getSession();
+  var games=loadGames();
+  var tipps=getTipps();
+  var userTipps=tipps[user]||{};
+  var el=document.getElementById('tipp-games-list');
+
+  // Only show "upcoming" + "live" games that haven't started yet (status upcoming)
+  var bettable = games.filter(function(g){ return g.status==='upcoming'; });
+
+  if(!bettable.length){
+    el.innerHTML='<div class="empty-ticker"><div class="big">🗓️</div><strong>Noch keine Spiele zum Tippen</strong><p>Sobald der Admin Spiele anlegt, kannst du hier tippen.</p></div>';
+    return;
+  }
+
+  el.innerHTML = bettable.map(function(g, i){
+    // find real index in games array
+    var realIdx = games.indexOf(g);
+    var key = 'game_'+realIdx;
+    var saved = userTipps[key];
+    var homeVal = saved ? saved.home : '';
+    var awayVal = saved ? saved.away : '';
+    var cardClass = 'tipp-card'+(saved?' saved':'');
+    return '<div class="'+cardClass+'" id="tcard_'+realIdx+'">'
+      +'<div class="tipp-card-top">'
+      +'<span class="tipp-stage-badge">'+g.stage+'</span>'
+      +'<span class="tipp-time">'+(g.time||'Uhrzeit folgt')+' Uhr</span>'
+      +'</div>'
+      +'<div class="tipp-matchup">'
+      +'<div class="tipp-team-home"><div class="tipp-team-name">'+g.home+'</div><div class="tipp-team-sub">Heimteam</div></div>'
+      +'<div class="tipp-inputs">'
+      +'<input class="tipp-score-input" type="number" min="0" max="99" id="th_'+realIdx+'" value="'+homeVal+'" placeholder="0">'
+      +'<div class="tipp-colon">:</div>'
+      +'<input class="tipp-score-input" type="number" min="0" max="99" id="ta_'+realIdx+'" value="'+awayVal+'" placeholder="0">'
+      +'</div>'
+      +'<div class="tipp-team-away"><div class="tipp-team-name">'+g.away+'</div><div class="tipp-team-sub">Gastteam</div></div>'
+      +'</div>'
+      +'<div class="tipp-card-bottom">'
+      +'<div class="tipp-saved-info'+(saved?' show':'')+'" id="saved_'+realIdx+'">✓ Tipp gespeichert: '+(saved?saved.home+':'+saved.away:'')+'</div>'
+      +'<button class="btn-tipp-save" onclick="saveTipp('+realIdx+')">Tipp speichern</button>'
+      +'</div>'
+      +'</div>';
+  }).join('');
+}
+
+// ── SAVE TIPP
+function saveTipp(realIdx){
+  var user=getSession(); if(!user) return;
+  var h=parseInt(document.getElementById('th_'+realIdx).value,10);
+  var a=parseInt(document.getElementById('ta_'+realIdx).value,10);
+  if(isNaN(h)||isNaN(a)||h<0||a<0){ alert('Bitte gültige Zahlen eingeben.'); return; }
+  var tipps=getTipps();
+  if(!tipps[user]) tipps[user]={};
+  var key='game_'+realIdx;
+  tipps[user][key]={home:h,away:a};
+  saveTipps(tipps);
+  // update UI
+  var card=document.getElementById('tcard_'+realIdx);
+  if(card){ card.classList.add('saved'); }
+  var si=document.getElementById('saved_'+realIdx);
+  if(si){ si.textContent='✓ Tipp gespeichert: '+h+':'+a; si.classList.add('show'); }
+}
+
+// ── LEADERBOARD (based on exact score tipps on finished games)
+function renderLeaderboard(){
+  var users=getUsers();
+  var tipps=getTipps();
+  var games=loadGames();
+  var scores=[];
+  Object.keys(users).forEach(function(u){
+    var pts=0;
+    var userTipps=tipps[u]||{};
+    games.forEach(function(g,i){
+      if(g.status!=='finished'||!g.score) return;
+      var parts=g.score.split(':');
+      if(parts.length!==2) return;
+      var rh=parseInt(parts[0]); var ra=parseInt(parts[1]);
+      var t=userTipps['game_'+i];
+      if(!t) return;
+      if(t.home===rh&&t.away===ra){ pts+=3; } // exact
+      else if((t.home-t.away===rh-ra)||(t.home>t.away&&rh>ra)||(t.home<t.away&&rh<ra)){ pts+=1; } // tendency
+    });
+    scores.push({user:u,name:users[u].name,pts:pts});
+  });
+  scores.sort(function(a,b){ return b.pts-a.pts; });
+  var me=getSession();
+  var el=document.getElementById('lb-list');
+  if(!scores.length){ el.innerHTML='<div class="lb-empty">Noch keine Tipps abgegeben.</div>'; return; }
+  el.innerHTML=scores.map(function(s,i){
+    return '<div class="lb-row'+(s.user===me?' me':'')+'">'
+      +'<div class="lb-rank">'+(i+1)+'</div>'
+      +'<div class="lb-name">'+(s.user===me?'⭐ ':'')+s.name+'</div>'
+      +'<div><span class="lb-pts">'+s.pts+'</span><span class="lb-pts-label">Pkt</span></div>'
+      +'</div>';
+  }).join('');
+}
+
+// ── INIT TIPP ON LOAD
+(function(){
+  if(getSession()) showTippArea();
+})();
 
 // ── SCROLL REVEAL
 var revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-scale');
