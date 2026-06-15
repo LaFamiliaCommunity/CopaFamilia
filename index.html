@@ -642,6 +642,7 @@
       <div id="tab-register">
         <div class="form-group"><label>Dein Name</label><input type="text" id="reg-name" placeholder="z.B. El Capitan"></div>
         <div class="form-group"><label>Benutzername</label><input type="text" id="reg-user" placeholder="@username"></div>
+        <div class="form-group"><label>Handynummer</label><input type="tel" id="reg-phone" placeholder="+49 123 456789"></div>
         <div class="form-group"><label>Passwort</label><input type="password" id="reg-pw" placeholder="Mindestens 4 Zeichen"></div>
         <div class="auth-msg" id="reg-msg"></div>
         <button class="btn-auth" onclick="doRegister()">Konto erstellen ✓</button>
@@ -684,8 +685,8 @@
   <div class="footer-tags">#copafamilia · #lafamilia · #lafamiliagermany · #turnier · #frankfurt</div>
 </footer>
 
-<!-- ADMIN FAB -->
-<button class="admin-fab" onclick="openAdmin()">⚙ Admin</button>
+<!-- ADMIN FAB - hidden, triggered by pressing Ctrl+Shift+A -->
+<button class="admin-fab" id="admin-fab" onclick="openAdmin()" style="display:none">⚙</button>
 
 <!-- ADMIN OVERLAY -->
 <div class="overlay" id="overlay">
@@ -763,6 +764,11 @@
           <button class="btn-save" onclick="saveGame()">Speichern</button>
         </div>
       </div>
+
+      <!-- TIPP ÜBERSICHT -->
+      <div class="form-sep" style="margin-top:28px"></div>
+      <div class="form-subtitle" style="margin-top:4px">📊 Tipp-Übersicht</div>
+      <div id="admin-tipp-table" style="overflow-x:auto;margin-top:12px"></div>
     </div>
 
   </div>
